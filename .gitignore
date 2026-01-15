@@ -1,0 +1,32 @@
+target/
+*.class
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDEs
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# Logs and OS
+*.log
+.DS_Store
+*.bak
+*.swp
+*.tmp
+
+# Local Data
+data/
+bin/
+h2-db/
+
+# Git
+.git/
